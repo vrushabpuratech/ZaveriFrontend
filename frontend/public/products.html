@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Premium Jewelry Components | Kulin Zaveri</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="navigation-header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="navigation-logo">Kulin Zaveri</a>
+                
+                <!-- Desktop Navigation -->
+                <nav class="desktop-nav">
+                    <ul class="navigation-menu">
+                        <li><a href="index.html" class="navigation-link">Home</a></li>
+                        <li><a href="about.html" class="navigation-link">About</a></li>
+                        <li><a href="products.html" class="navigation-link active">Products</a></li>
+                        <li><a href="testimonials.html" class="navigation-link">Testimonials</a></li>
+                        <li><a href="contact.html" class="navigation-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav class="mobile-nav" id="mobileNav">
+                <ul>
+                    <li><a href="index.html" class="navigation-link">Home</a></li>
+                    <li><a href="about.html" class="navigation-link">About</a></li>
+                    <li><a href="products.html" class="navigation-link">Products</a></li>
+                    <li><a href="testimonials.html" class="navigation-link">Testimonials</a></li>
+                    <li><a href="contact.html" class="navigation-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Header Section -->
+        <section class="section-padding-small">
+            <div class="container">
+                <div class="section-header">
+                    <h1 class="hero-large">Premium Jewelry Components</h1>
+                    <p class="body-large">
+                        Discover our comprehensive collection of jewelry findings and components, crafted with precision and available in multiple precious metal options.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-container">
+                    <h3 class="heading-3">Filter by Metal Type</h3>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="Gold">Gold</button>
+                        <button class="filter-btn" data-filter="Platinum">Platinum</button>
+                        <button class="filter-btn" data-filter="14kt">14kt</button>
+                        <button class="filter-btn" data-filter="18k">18k</button>
+                        <button class="filter-btn" data-filter="22k">22k</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="grid-product-showcase" id="productsGrid">
+                    <div class="product-card hover-lift" data-variants="Gold,Platinum,14kt,18k,22k">
+                        <img src="https://images.unsplash.com/photo-1708221269460-fc630272e54d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxqZXdlbHJ5JTIwZmluZGluZ3N8ZW58MHx8fHwxNzU4ODgzMjI5fDA&ixlib=rb-4.1.0&q=85"
+                             alt="Backs & Posts"
+                             class="product-card-image">
+                        <div class="product-card-content">
+                            <span class="category-tag">Earring Components</span>
+                            <h3 class="product-card-title">Backs & Posts</h3>
+                            <p class="product-card-description">
+                                Premium quality earring backs and posts designed for secure and comfortable wear. Available in various sizes and finishes.
+                            </p>
+                            <div class="available-in">
+                                <p class="availability-label">Available in:</p>
+                                <div class="product-variants">
+                                    <span class="variant-tag">Gold</span>
+                                    <span class="variant-tag">Platinum</span>
+                                    <span class="variant-tag">14kt</span>
+                                    <span class="variant-tag">18k</span>
+                                    <span class="variant-tag">22k</span>
+                                </div>
+                            </div>
+                            <button class="btn-secondary inquire-btn">Inquire Now</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card hover-lift" data-variants="Gold,Platinum,14kt,18k,22k">
+                        <img src="https://images.pexels.com/photos/10552043/pexels-photo-10552043.jpeg"
+                             alt="South Screw"
+                             class="product-card-image">
+                        <div class="product-card-content">
+                            <span class="category-tag">Closure Systems</span>
+                            <h3 class="product-card-title">South Screw</h3>
+                            <p class="product-card-description">
+                                Traditional south Indian style screws for secure jewelry closure. Precision-engineered for smooth operation.
+                            </p>
+                            <div class="available-in">
+                                <p class="availability-label">Available in:</p>
+                                <div class="product-variants">
+                                    <span class="variant-tag">Gold</span>
+                                    <span class="variant-tag">Platinum</span>
+                                    <span class="variant-tag">14kt</span>
+                                    <span class="variant-tag">18k</span>
+                                    <span class="variant-tag">22k</span>
+                                </div>
+                            </div>
+                            <button class="btn-secondary inquire-btn">Inquire Now</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card hover-lift" data-variants="Gold,14kt,18k,22k">
+                        <img src="https://images.unsplash.com/photo-1640324227718-f997fe8e9478?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxqZXdlbHJ5JTIwY29tcG9uZW50c3xlbnwwfHx8fDE3NTg4ODMyMzV8MA&ixlib=rb-4.1.0&q=85"
+                             alt="Nose Pin"
+                             class="product-card-image">
+                        <div class="product-card-content">
+                            <span class="category-tag">Pins & Studs</span>
+                            <h3 class="product-card-title">Nose Pin</h3>
+                            <p class="product-card-description">
+                                Elegant nose pins crafted with attention to detail. Comfortable and secure for everyday wear.
+                            </p>
+                            <div class="available-in">
+                                <p class="availability-label">Available in:</p>
+                                <div class="product-variants">
+                                    <span class="variant-tag">Gold</span>
+                                    <span class="variant-tag">14kt</span>
+                                    <span class="variant-tag">18k</span>
+                                    <span class="variant-tag">22k</span>
+                                </div>
+                            </div>
+                            <button class="btn-secondary inquire-btn">Inquire Now</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card hover-lift" data-variants="Gold,Platinum,14kt,18k,22k">
+                        <img src="https://images.unsplash.com/photo-1708221269786-7cafa3332970?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHw0fHxqZXdlbHJ5JTIwZmluZGluZ3N8ZW58MHx8fHwxNzU4ODgzMjI5fDA&ixlib=rb-4.1.0&q=85"
+                             alt="Fish Locks"
+                             class="product-card-image">
+                        <div class="product-card-content">
+                            <span class="category-tag">Clasps & Locks</span>
+                            <h3 class="product-card-title">Fish Locks</h3>
+                            <p class="product-card-description">
+                                Secure fish-style locks for necklaces and bracelets. Reliable mechanism with aesthetic appeal.
+                            </p>
+                            <div class="available-in">
+                                <p class="availability-label">Available in:</p>
+                                <div class="product-variants">
+                                    <span class="variant-tag">Gold</span>
+                                    <span class="variant-tag">Platinum</span>
+                                    <span class="variant-tag">14kt</span>
+                                    <span class="variant-tag">18k</span>
+                                    <span class="variant-tag">22k</span>
+                                </div>
+                            </div>
+                            <button class="btn-secondary inquire-btn">Inquire Now</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card hover-lift" data-variants="Gold,Platinum,14kt,18k,22k">
+                        <img src="https://images.pexels.com/photos/20610617/pexels-photo-20610617.jpeg"
+                             alt="Lobster Locks"
+                             class="product-card-image">
+                        <div class="product-card-content">
+                            <span class="category-tag">Clasps & Locks</span>
+                            <h3 class="product-card-title">Lobster Locks</h3>
+                            <p class="product-card-description">
+                                Popular lobster claw clasps offering excellent security and ease of use. Available in multiple sizes.
+                            </p>
+                            <div class="available-in">
+                                <p class="availability-label">Available in:</p>
+                                <div class="product-variants">
+                                    <span class="variant-tag">Gold</span>
+                                    <span class="variant-tag">Platinum</span>
+                                    <span class="variant-tag">14kt</span>
+                                    <span class="variant-tag">18k</span>
+                                    <span class="variant-tag">22k</span>
+                                </div>
+                            </div>
+                            <button class="btn-secondary inquire-btn">Inquire Now</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card hover-lift" data-variants="Gold,Platinum,14kt,18k,22k">
+                        <img src="https://images.pexels.com/photos/3725730/pexels-photo-3725730.jpeg"
+                             alt="Lazer Wire"
+                             class="product-card-image">
+                        <div class="product-card-content">
+                            <span class="category-tag">Wire & Chain</span>
+                            <h3 class="product-card-title">Lazer Wire</h3>
+                            <p class="product-card-description">
+                                Precision laser-cut wire components for delicate jewelry work. Perfect for intricate designs.
+                            </p>
+                            <div class="available-in">
+                                <p class="availability-label">Available in:</p>
+                                <div class="product-variants">
+                                    <span class="variant-tag">Gold</span>
+                                    <span class="variant-tag">Platinum</span>
+                                    <span class="variant-tag">14kt</span>
+                                    <span class="variant-tag">18k</span>
+                                    <span class="variant-tag">22k</span>
+                                </div>
+                            </div>
+                            <button class="btn-secondary inquire-btn">Inquire Now</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card hover-lift" data-variants="Gold,Platinum,14kt,18k,22k">
+                        <img src="https://images.pexels.com/photos/10474312/pexels-photo-10474312.jpeg"
+                             alt="Jump Rings"
+                             class="product-card-image">
+                        <div class="product-card-content">
+                            <span class="category-tag">Connectors</span>
+                            <h3 class="product-card-title">Jump Rings</h3>
+                            <p class="product-card-description">
+                                Essential connectors available in various gauges and diameters. Soldered and unsoldered options available.
+                            </p>
+                            <div class="available-in">
+                                <p class="availability-label">Available in:</p>
+                                <div class="product-variants">
+                                    <span class="variant-tag">Gold</span>
+                                    <span class="variant-tag">Platinum</span>
+                                    <span class="variant-tag">14kt</span>
+                                    <span class="variant-tag">18k</span>
+                                    <span class="variant-tag">22k</span>
+                                </div>
+                            </div>
+                            <button class="btn-secondary inquire-btn">Inquire Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact CTA -->
+        <section class="cta-section section-padding-small">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="hero-medium">Need Custom Components?</h2>
+                    <p class="body-large cta-description">
+                        We also create custom jewelry components to your specifications. Contact us to discuss your unique requirements and get a personalized quote.
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn-primary">Get Custom Quote</a>
+                        <a href="https://wa.me/919004814227" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                            WhatsApp Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Section -->
+                <div class="footer-brand">
+                    <h3 class="heading-3">Kulin Zaveri</h3>
+                    <p class="body-regular footer-description">
+                        Premium jewelry components and findings since 1975. Continuing the legacy of excellence in craftsmanship.
+                    </p>
+                    <a href="https://wa.me/919004814227" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        WhatsApp Us
+                    </a>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4 class="heading-3">Quick Links</h4>
+                    <ul class="footer-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h4 class="heading-3">Contact Information</h4>
+                    <div class="contact-details">
+                        <p>Sion, Mumbai</p>
+                        <p>Maharashtra 400022</p>
+                        <p>Phone: +91 9004814227</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+                <p class="body-small">© 2025 Kulin Zaveri. All rights reserved.</p>
+                <p class="body-small">Established 1975 by Narendra Zaveri</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <style>
+        .filter-section {
+            background: var(--bg-secondary);
+            padding: 40px 0;
+        }
+        
+        .filter-container {
+            text-align: center;
+        }
+        
+        .filter-container h3 {
+            margin-bottom: 24px;
+        }
+        
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        
+        .filter-btn {
+            padding: 12px 20px;
+            border: 1px solid var(--border-medium);
+            background: transparent;
+            color: var(--text-primary);
+            border-radius: 0px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 14px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--text-primary);
+            color: var(--bg-primary);
+        }
+        
+        .category-tag {
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-size: 11px;
+            margin-bottom: 8px;
+            display: block;
+        }
+        
+        .available-in {
+            margin-bottom: 16px;
+        }
+        
+        .availability-label {
+            margin-bottom: 8px;
+            color: var(--text-meta);
+            font-weight: 600;
+            font-size: 12px;
+        }
+        
+        .inquire-btn {
+            width: 100%;
+            text-align: center;
+            justify-content: center;
+        }
+    </style>
+</body>
+</html>
