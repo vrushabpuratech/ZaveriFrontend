@@ -1,227 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kulin Zaveri - Exquisite Jewelry Components Since 1975</title>
-    <link rel="stylesheet" href="styles.css">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Kulin Zaveri - Exquisite Jewelry Components Since 1975" />
+    <title>Kulin Zaveri - Jewelry Components</title>
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        background: #fffef2;
+        margin: 0;
+        padding: 40px;
+        color: #333;
+      }
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .title {
+        font-family: 'Crimson Text', serif;
+        font-size: 32px;
+        margin-bottom: 20px;
+        color: #333;
+      }
+      .description {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #666;
+        margin-bottom: 30px;
+      }
+      .links {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .btn {
+        background: transparent;
+        color: #333;
+        border: 1px solid #333;
+        padding: 12px 24px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+        transition: all 0.2s ease;
+      }
+      .btn:hover {
+        background: #333;
+        color: #fffef2;
+      }
+    </style>
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
-</head>
-<body>
-    <!-- Header -->
-    <header class="navigation-header">
-        <div class="container">
-            <div class="nav-wrapper">
-                <a href="index.html" class="navigation-logo">Kulin Zaveri</a>
-                
-                <!-- Desktop Navigation -->
-                <nav class="desktop-nav">
-                    <ul class="navigation-menu">
-                        <li><a href="index.html" class="navigation-link active">Home</a></li>
-                        <li><a href="about.html" class="navigation-link">About</a></li>
-                        <li><a href="products.html" class="navigation-link">Products</a></li>
-                        <li><a href="testimonials.html" class="navigation-link">Testimonials</a></li>
-                        <li><a href="contact.html" class="navigation-link">Contact</a></li>
-                    </ul>
-                </nav>
-
-                <!-- Mobile Menu Toggle -->
-                <button class="mobile-menu-toggle" id="mobileMenuToggle">
-                    <span class="hamburger-line"></span>
-                    <span class="hamburger-line"></span>
-                    <span class="hamburger-line"></span>
-                </button>
-            </div>
-
-            <!-- Mobile Navigation -->
-            <nav class="mobile-nav" id="mobileNav">
-                <ul>
-                    <li><a href="index.html" class="navigation-link">Home</a></li>
-                    <li><a href="about.html" class="navigation-link">About</a></li>
-                    <li><a href="products.html" class="navigation-link">Products</a></li>
-                    <li><a href="testimonials.html" class="navigation-link">Testimonials</a></li>
-                    <li><a href="contact.html" class="navigation-link">Contact</a></li>
-                </ul>
-            </nav>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root">
+      <!-- Fallback content for when React is loading or if you prefer static HTML -->
+      <div class="container">
+        <h1 class="title">Kulin Zaveri</h1>
+        <p class="description">
+          Premium jewelry components and findings since 1975. 
+          Choose between our React application or static HTML version.
+        </p>
+        <div class="links">
+          <a href="/home.html" class="btn">View Static HTML Site</a>
+          <a href="/" class="btn" onclick="location.reload()">Load React App</a>
         </div>
-    </header>
-
-    <main>
-        <!-- Hero Section -->
-        <section class="section-padding">
-            <div class="container">
-                <div class="grid-two-column">
-                    <div>
-                        <h1 class="hero-large">
-                            Exquisite Jewelry Components Since 1975
-                        </h1>
-                        <p class="body-large hero-description">
-                            Continuing the legacy of Narendra Zaveri with premium quality findings, components, and accessories for discerning jewelry makers and retailers.
-                        </p>
-                        <div class="cta-buttons">
-                            <a href="products.html" class="btn-primary">Explore Products</a>
-                            <a href="about.html" class="btn-secondary">Our Story</a>
-                        </div>
-                    </div>
-                    <div class="hero-image">
-                        <img src="https://images.unsplash.com/photo-1667419941709-7db68fe7828f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxqZXdlbHJ5JTIwY29tcG9uZW50c3xlbnwwfHx8fDE3NTg4ODMyMzV8MA&ixlib=rb-4.1.0&q=85"
-                             alt="Jewelry Components"
-                             class="hero-main-image">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Stats Section -->
-        <section class="stats-section">
-            <div class="container">
-                <div class="stats-grid">
-                    <div class="stat-item">
-                        <div class="stat-icon">⏰</div>
-                        <h3 class="heading-2">50+ Years</h3>
-                        <p class="body-regular">Experience in jewelry components</p>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-icon">🏆</div>
-                        <h3 class="heading-2">Premium Quality</h3>
-                        <p class="body-regular">Gold, Platinum, and fine metal varieties</p>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-icon">👥</div>
-                        <h3 class="heading-2">Trusted</h3>
-                        <p class="body-regular">By jewelry makers across Mumbai</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Featured Products -->
-        <section class="section-padding">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="hero-medium">Featured Components</h2>
-                    <p class="body-large">Discover our most popular jewelry findings and components</p>
-                </div>
-
-                <div class="grid-product-showcase">
-                    <div class="product-card hover-lift">
-                        <img src="https://images.unsplash.com/photo-1708221269460-fc630272e54d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxqZXdlbHJ5JTIwZmluZGluZ3N8ZW58MHx8fHwxNzU4ODgzMjI5fDA&ixlib=rb-4.1.0&q=85"
-                             alt="Backs & Posts"
-                             class="product-card-image">
-                        <div class="product-card-content">
-                            <h3 class="product-card-title">Backs & Posts</h3>
-                            <p class="product-card-description">Premium quality earring backs and posts for secure and comfortable wear.</p>
-                            <div class="product-variants">
-                                <span class="variant-tag">Gold</span>
-                                <span class="variant-tag">Platinum</span>
-                                <span class="variant-tag">14kt</span>
-                                <span class="variant-tag">18k</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="product-card hover-lift">
-                        <img src="https://images.unsplash.com/photo-1640324227718-f997fe8e9478?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxqZXdlbHJ5JTIwY29tcG9uZW50c3xlbnwwfHx8fDE3NTg4ODMyMzV8MA&ixlib=rb-4.1.0&q=85"
-                             alt="Jump Rings"
-                             class="product-card-image">
-                        <div class="product-card-content">
-                            <h3 class="product-card-title">Jump Rings</h3>
-                            <p class="product-card-description">Essential connectors for all your jewelry making needs, available in multiple sizes.</p>
-                            <div class="product-variants">
-                                <span class="variant-tag">Gold</span>
-                                <span class="variant-tag">Platinum</span>
-                                <span class="variant-tag">14kt</span>
-                                <span class="variant-tag">18k</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="product-card hover-lift">
-                        <img src="https://images.pexels.com/photos/10552043/pexels-photo-10552043.jpeg"
-                             alt="Lobster Locks"
-                             class="product-card-image">
-                        <div class="product-card-content">
-                            <h3 class="product-card-title">Lobster Locks</h3>
-                            <p class="product-card-description">Secure and elegant clasps for necklaces and bracelets with smooth operation.</p>
-                            <div class="product-variants">
-                                <span class="variant-tag">Gold</span>
-                                <span class="variant-tag">Platinum</span>
-                                <span class="variant-tag">14kt</span>
-                                <span class="variant-tag">18k</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="section-cta">
-                    <a href="products.html" class="btn-primary">
-                        View All Products
-                        <span class="btn-arrow">→</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA Section -->
-        <section class="cta-section section-padding-small">
-            <div class="container">
-                <div class="cta-content">
-                    <h2 class="hero-medium">Ready to Enhance Your Jewelry Collection?</h2>
-                    <p class="body-large cta-description">
-                        Contact us today to discuss your jewelry component needs. We're here to help you find the perfect findings for your creations.
-                    </p>
-                    <a href="contact.html" class="btn-primary">Get in Touch</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <!-- Brand Section -->
-                <div class="footer-brand">
-                    <h3 class="heading-3">Kulin Zaveri</h3>
-                    <p class="body-regular footer-description">
-                        Premium jewelry components and findings since 1975. Continuing the legacy of excellence in craftsmanship.
-                    </p>
-                    <a href="https://wa.me/919004814227" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-                        WhatsApp Us
-                    </a>
-                </div>
-
-                <!-- Quick Links -->
-                <div class="footer-links">
-                    <h4 class="heading-3">Quick Links</h4>
-                    <ul class="footer-menu">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="products.html">Products</a></li>
-                        <li><a href="testimonials.html">Testimonials</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-
-                <!-- Contact Info -->
-                <div class="footer-contact">
-                    <h4 class="heading-3">Contact Information</h4>
-                    <div class="contact-details">
-                        <p>Sion, Mumbai</p>
-                        <p>Maharashtra 400022</p>
-                        <p>Phone: +91 9004814227</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Bottom Bar -->
-            <div class="footer-bottom">
-                <p class="body-small">© 2025 Kulin Zaveri. All rights reserved.</p>
-                <p class="body-small">Established 1975 by Narendra Zaveri</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
+      </div>
+    </div>
+  </body>
 </html>
