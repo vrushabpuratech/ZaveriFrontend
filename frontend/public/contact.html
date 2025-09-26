@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Get in Touch | Kulin Zaveri</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="navigation-header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="navigation-logo">Kulin Zaveri</a>
+                
+                <!-- Desktop Navigation -->
+                <nav class="desktop-nav">
+                    <ul class="navigation-menu">
+                        <li><a href="index.html" class="navigation-link">Home</a></li>
+                        <li><a href="about.html" class="navigation-link">About</a></li>
+                        <li><a href="products.html" class="navigation-link">Products</a></li>
+                        <li><a href="testimonials.html" class="navigation-link">Testimonials</a></li>
+                        <li><a href="contact.html" class="navigation-link active">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav class="mobile-nav" id="mobileNav">
+                <ul>
+                    <li><a href="index.html" class="navigation-link">Home</a></li>
+                    <li><a href="about.html" class="navigation-link">About</a></li>
+                    <li><a href="products.html" class="navigation-link">Products</a></li>
+                    <li><a href="testimonials.html" class="navigation-link">Testimonials</a></li>
+                    <li><a href="contact.html" class="navigation-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Header Section -->
+        <section class="section-padding-small">
+            <div class="container">
+                <div class="section-header">
+                    <h1 class="hero-large">Get in Touch</h1>
+                    <p class="body-large">
+                        Ready to discuss your jewelry component needs? We're here to help you find the perfect findings for your creations. Reach out to us today.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Information & Form -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="grid-two-column">
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <h2 class="hero-medium">Contact Information</h2>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details-item">
+                                <h3 class="heading-3">Address</h3>
+                                <p class="body-regular contact-text">
+                                    Sion, Mumbai<br>
+                                    Maharashtra 400022<br>
+                                    India
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details-item">
+                                <h3 class="heading-3">Phone</h3>
+                                <p class="body-regular contact-text">
+                                    <a href="tel:+919004814227" class="contact-link">+91 9004814227</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-details-item">
+                                <h3 class="heading-3">Business Hours</h3>
+                                <p class="body-regular contact-text">
+                                    Monday - Saturday: 10:00 AM - 7:00 PM<br>
+                                    Sunday: Closed
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-details-item">
+                                <h3 class="heading-3">WhatsApp</h3>
+                                <a href="https://wa.me/919004814227" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                                    Message us on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <div class="contact-form-wrapper">
+                            <h2 class="hero-medium">Send us a Message</h2>
+                            
+                            <form id="contactForm" class="contact-form">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Full Name *</label>
+                                    <input type="text" id="name" name="name" class="form-input" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" id="email" name="email" class="form-input" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contact" class="form-label">Contact Number *</label>
+                                    <div class="phone-input-wrapper">
+                                        <span class="country-code">+91</span>
+                                        <input type="tel" id="contact" name="contact" class="form-input phone-input" placeholder="9004814227" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="company" class="form-label">Company/Business Name</label>
+                                    <input type="text" id="company" name="company" class="form-input" placeholder="Optional">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Message *</label>
+                                    <textarea id="message" name="message" rows="6" class="form-textarea" 
+                                              placeholder="Tell us about your jewelry component requirements..." required></textarea>
+                                </div>
+
+                                <button type="submit" class="btn-primary form-submit">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map/Location Section -->
+        <section class="cta-section section-padding-small">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="hero-medium">Visit Our Location</h2>
+                    <p class="body-large cta-description">
+                        Located in the heart of Mumbai's jewelry district, our showroom and workshop are easily accessible. Schedule a visit to see our complete range of components in person.
+                    </p>
+                    <div class="map-placeholder">
+                        <div class="map-content">
+                            <div class="map-icon">🗺️</div>
+                            <p class="body-large">Interactive map coming soon</p>
+                            <p class="body-regular map-address">Sion, Mumbai, Maharashtra 400022</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Section -->
+                <div class="footer-brand">
+                    <h3 class="heading-3">Kulin Zaveri</h3>
+                    <p class="body-regular footer-description">
+                        Premium jewelry components and findings since 1975. Continuing the legacy of excellence in craftsmanship.
+                    </p>
+                    <a href="https://wa.me/919004814227" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        WhatsApp Us
+                    </a>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4 class="heading-3">Quick Links</h4>
+                    <ul class="footer-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h4 class="heading-3">Contact Information</h4>
+                    <div class="contact-details">
+                        <p>Sion, Mumbai</p>
+                        <p>Maharashtra 400022</p>
+                        <p>Phone: +91 9004814227</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+                <p class="body-small">© 2025 Kulin Zaveri. All rights reserved.</p>
+                <p class="body-small">Established 1975 by Narendra Zaveri</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <style>
+        .contact-info {
+            margin-bottom: 40px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        
+        .contact-icon {
+            font-size: 24px;
+            margin-top: 4px;
+        }
+        
+        .contact-details-item h3 {
+            margin-bottom: 8px;
+        }
+        
+        .contact-text {
+            color: var(--text-secondary);
+        }
+        
+        .contact-link {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+        
+        .contact-link:hover {
+            color: var(--text-primary);
+        }
+        
+        .contact-form-wrapper {
+            background: var(--bg-secondary);
+            padding: 40px;
+            border-radius: 0px;
+            border: 1px solid var(--border-light);
+        }
+        
+        .contact-form h2 {
+            margin-bottom: 24px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+            font-weight: 500;
+            font-size: 14px;
+        }
+        
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 16px;
+            border: 1px solid var(--border-medium);
+            border-radius: 0px;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-size: 14px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+        
+        .form-input:focus,
+        .form-textarea:focus {
+            border-color: var(--text-primary);
+        }
+        
+        .phone-input-wrapper {
+            display: flex;
+            align-items: center;
+        }
+        
+        .country-code {
+            padding: 16px 12px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-medium);
+            border-right: none;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        
+        .phone-input {
+            border-left: none;
+        }
+        
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .form-submit {
+            width: 100%;
+        }
+        
+        .map-placeholder {
+            background: var(--bg-subtle);
+            padding: 60px 40px;
+            border-radius: 0px;
+            border: 1px solid var(--border-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 300px;
+            margin-top: 32px;
+        }
+        
+        .map-content {
+            text-align: center;
+        }
+        
+        .map-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+        
+        .map-content p {
+            color: var(--text-secondary);
+        }
+        
+        .map-address {
+            color: var(--text-light);
+            margin-top: 8px;
+        }
+        
+        @media (max-width: 1024px) {
+            .contact-form-wrapper {
+                padding: 32px 24px;
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .phone-input-wrapper {
+                flex-direction: column;
+            }
+            
+            .country-code {
+                width: 100%;
+                border-right: 1px solid var(--border-medium);
+                border-bottom: none;
+            }
+            
+            .phone-input {
+                border-left: 1px solid var(--border-medium);
+                border-top: none;
+            }
+            
+            .map-placeholder {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</body>
+</html>
